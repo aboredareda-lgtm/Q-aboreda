@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <title>متابعة قراءة القرآن</title>
+    <style>
+        body { 
+            background: black; 
+            color: gold; 
+            font-family: Arial; 
+            text-align: center; 
+            padding: 20px; 
+        }
+        input, select, button { 
+            padding: 15px; 
+            margin: 10px; 
+            font-size: 18px; 
+            border-radius: 8px; 
+        }
+        button { 
+            background: gold; 
+            color: black; 
+            border: none; 
+            cursor: pointer; 
+        }
+    </style>
+</head>
+<body>
+    <h1>📖 متابعة قراءة القرآن</h1>
+    
+    <h2>تقدمك الحالي:</h2>
+    <p>السورة: <span id="surah">الفاتحة</span></p>
+    <p>الآية: <span id="verse">1</span></p>
+    
+    <h2>تحديث التقدم:</h2>
+    <select id="newSurah">
+        <option>الفاتحة</option>
+        <option>البقرة</option>
+        <option>آل عمران</option>
+        <option>النساء</option>
+    </select>
+    
+    <input type="number" id="newVerse" placeholder="رقم الآية">
+    
+    <button onclick="update()">تحديث</button>
+    
+    <script>
+        function update() {
+            document.getElementById('surah').innerText = document.getElementById('newSurah').value;
+            document.getElementById('verse').innerText = document.getElementById('newVerse').value;
+            alert('تم التحديث!');
+        }
+    </script>
+</body>
+</html>
